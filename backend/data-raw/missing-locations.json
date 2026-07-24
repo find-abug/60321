@@ -1,0 +1,505 @@
+[
+  {
+    "name": "保田",
+    "code": "BTE"
+  },
+  {
+    "name": "北滩",
+    "code": "BEJ"
+  },
+  {
+    "name": "巴图营",
+    "code": "BWT"
+  },
+  {
+    "name": "大洋",
+    "code": "DUU"
+  },
+  {
+    "name": "古路",
+    "code": "GOE"
+  },
+  {
+    "name": "果珠",
+    "code": "GZE"
+  },
+  {
+    "name": "灰埠",
+    "code": "KBK"
+  },
+  {
+    "name": "河东里",
+    "code": "KLJ"
+  },
+  {
+    "name": "后吕村",
+    "code": "HIP"
+  },
+  {
+    "name": "金普",
+    "code": "PWT"
+  },
+  {
+    "name": "井湾",
+    "code": "JWA"
+  },
+  {
+    "name": "济源",
+    "code": "JYF",
+    "loc": "济源市"
+  },
+  {
+    "name": "江阴",
+    "code": "KYH",
+    "loc": "江阴市"
+  },
+  {
+    "name": "昆玉",
+    "code": "ESR",
+    "loc": "昆玉市"
+  },
+  {
+    "name": "开远南",
+    "code": "KUM"
+  },
+  {
+    "name": "琅勃拉邦",
+    "code": "VJM"
+  },
+  {
+    "name": "陆丰东",
+    "code": "LDA"
+  },
+  {
+    "name": "陆丰南",
+    "code": "LAA"
+  },
+  {
+    "name": "罗浮山",
+    "code": "LVA"
+  },
+  {
+    "name": "芦官",
+    "code": "LAE"
+  },
+  {
+    "name": "临高南",
+    "code": "KGQ",
+    "loc": "临高县"
+  },
+  {
+    "name": "绿化",
+    "code": "LWJ",
+    "loc": "嘉峪关市"
+  },
+  {
+    "name": "珞璜东",
+    "code": "LHE"
+  },
+  {
+    "name": "临海南",
+    "code": "LHU"
+  },
+  {
+    "name": "凌海南",
+    "code": "UNT"
+  },
+  {
+    "name": "乐平北",
+    "code": "LKG",
+    "loc": "乐平市"
+  },
+  {
+    "name": "陵水",
+    "code": "LIQ",
+    "loc": "陵水黎族自治县"
+  },
+  {
+    "name": "练塘",
+    "code": "LTU"
+  },
+  {
+    "name": "礼贤",
+    "code": "LXI"
+  },
+  {
+    "name": "龙兴",
+    "code": "LIE"
+  },
+  {
+    "name": "兰溪东",
+    "code": "LZU"
+  },
+  {
+    "name": "礼乐",
+    "code": "UEQ"
+  },
+  {
+    "name": "莱州",
+    "code": "VPK"
+  },
+  {
+    "name": "马鞍",
+    "code": "MAE"
+  },
+  {
+    "name": "漫川关",
+    "code": "MHY"
+  },
+  {
+    "name": "磨丁",
+    "code": "VBM"
+  },
+  {
+    "name": "帽峰山",
+    "code": "MTQ"
+  },
+  {
+    "name": "磨憨",
+    "code": "MHM"
+  },
+  {
+    "name": "墨江",
+    "code": "MJM"
+  },
+  {
+    "name": "孟赛",
+    "code": "VFM"
+  },
+  {
+    "name": "麻阳西",
+    "code": "MYA"
+  },
+  {
+    "name": "南安北",
+    "code": "NUS"
+  },
+  {
+    "name": "纳堆",
+    "code": "VCM"
+  },
+  {
+    "name": "宁洱",
+    "code": "NEM"
+  },
+  {
+    "name": "宁国南",
+    "code": "NIU"
+  },
+  {
+    "name": "南彭",
+    "code": "NAE"
+  },
+  {
+    "name": "南屯",
+    "code": "NTR"
+  },
+  {
+    "name": "楠溪江",
+    "code": "NJU"
+  },
+  {
+    "name": "朋普",
+    "code": "PRM"
+  },
+  {
+    "name": "蒲缥",
+    "code": "PUM"
+  },
+  {
+    "name": "彭水西",
+    "code": "PEE"
+  },
+  {
+    "name": "琶洲",
+    "code": "PTQ"
+  },
+  {
+    "name": "平庄北",
+    "code": "PZD"
+  },
+  {
+    "name": "清华园",
+    "code": "QHP"
+  },
+  {
+    "name": "潜山",
+    "code": "QSU"
+  },
+  {
+    "name": "秦王川",
+    "code": "QWJ"
+  },
+  {
+    "name": "三岔湖",
+    "code": "SCE"
+  },
+  {
+    "name": "山丹马场",
+    "code": "JEJ"
+  },
+  {
+    "name": "沙湖",
+    "code": "OHJ"
+  },
+  {
+    "name": "石河子",
+    "code": "SZR",
+    "loc": "石河子市"
+  },
+  {
+    "name": "深井",
+    "code": "SHQ"
+  },
+  {
+    "name": "水江西",
+    "code": "SVE"
+  },
+  {
+    "name": "双龙南",
+    "code": "SNE"
+  },
+  {
+    "name": "神木北",
+    "code": "OMV",
+    "loc": "神木市"
+  },
+  {
+    "name": "山南",
+    "code": "SAO"
+  },
+  {
+    "name": "神农架",
+    "code": "SMN"
+  },
+  {
+    "name": "石牌",
+    "code": "SPQ"
+  },
+  {
+    "name": "神山",
+    "code": "SRA"
+  },
+  {
+    "name": "水土",
+    "code": "SUE"
+  },
+  {
+    "name": "水茜",
+    "code": "SSS"
+  },
+  {
+    "name": "盛泽",
+    "code": "SJU"
+  },
+  {
+    "name": "三灶东",
+    "code": "SAA"
+  },
+  {
+    "name": "天府机场",
+    "code": "TIE"
+  },
+  {
+    "name": "统景",
+    "code": "TOE"
+  },
+  {
+    "name": "天门",
+    "code": "TKN",
+    "loc": "天门市"
+  },
+  {
+    "name": "图木舒克",
+    "code": "TMR",
+    "loc": "图木舒克市"
+  },
+  {
+    "name": "天涯海角",
+    "code": "THA"
+  },
+  {
+    "name": "天祝西",
+    "code": "TRJ"
+  },
+  {
+    "name": "乌丹",
+    "code": "IDC"
+  },
+  {
+    "name": "卫辉南",
+    "code": "WVF"
+  },
+  {
+    "name": "卧龙寺",
+    "code": "WLY"
+  },
+  {
+    "name": "万宁",
+    "code": "WNQ",
+    "loc": "万宁市"
+  },
+  {
+    "name": "万象",
+    "code": "YTM"
+  },
+  {
+    "name": "吴圩机场",
+    "code": "WJZ"
+  },
+  {
+    "name": "新宾",
+    "code": "XBD"
+  },
+  {
+    "name": "兴城西",
+    "code": "XXD"
+  },
+  {
+    "name": "香格里拉",
+    "code": "EUM"
+  },
+  {
+    "name": "香港西九龙",
+    "code": "XJA",
+    "loc": "香港特别行政区"
+  },
+  {
+    "name": "溪口",
+    "code": "XKU"
+  },
+  {
+    "name": "西双版纳",
+    "code": "ENM"
+  },
+  {
+    "name": "仙桃",
+    "code": "VTN",
+    "loc": "仙桃市"
+  },
+  {
+    "name": "小湾东",
+    "code": "XNM"
+  },
+  {
+    "name": "新沂南",
+    "code": "XYU"
+  },
+  {
+    "name": "新郑",
+    "code": "XNF"
+  },
+  {
+    "name": "小中甸",
+    "code": "EDM"
+  },
+  {
+    "name": "永安镇",
+    "code": "YQZ"
+  },
+  {
+    "name": "漾濞",
+    "code": "AVM"
+  },
+  {
+    "name": "宜城",
+    "code": "YYN"
+  },
+  {
+    "name": "阳春东",
+    "code": "YBQ"
+  },
+  {
+    "name": "燕湖",
+    "code": "YHA"
+  },
+  {
+    "name": "银花",
+    "code": "YWE"
+  },
+  {
+    "name": "元江",
+    "code": "AJM"
+  },
+  {
+    "name": "以勒",
+    "code": "YPE"
+  },
+  {
+    "name": "迎龙",
+    "code": "YVE"
+  },
+  {
+    "name": "衙门口东",
+    "code": "YMI"
+  },
+  {
+    "name": "银瓶",
+    "code": "KPQ",
+    "loc": "东莞市"
+  },
+  {
+    "name": "永庆",
+    "code": "YQL"
+  },
+  {
+    "name": "乐清东",
+    "code": "OLH"
+  },
+  {
+    "name": "玉泉镇",
+    "code": "YFR"
+  },
+  {
+    "name": "野象谷",
+    "code": "AGM"
+  },
+  {
+    "name": "杨源",
+    "code": "AYS"
+  },
+  {
+    "name": "阳宗",
+    "code": "AOM"
+  },
+  {
+    "name": "亦庄",
+    "code": "YUP"
+  },
+  {
+    "name": "崖州湾",
+    "code": "YWA"
+  },
+  {
+    "name": "张槎",
+    "code": "ZAA"
+  },
+  {
+    "name": "中川机场东",
+    "code": "ZRJ"
+  },
+  {
+    "name": "珠海机场",
+    "code": "ZJA"
+  },
+  {
+    "name": "治江",
+    "code": "ZIY"
+  },
+  {
+    "name": "竹料",
+    "code": "ZUA"
+  },
+  {
+    "name": "洲心",
+    "code": "ZIA"
+  },
+  {
+    "name": "招远",
+    "code": "VDK"
+  },
+  {
+    "name": "竹园",
+    "code": "ZUM"
+  }
+]

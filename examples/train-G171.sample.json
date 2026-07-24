@@ -1,0 +1,142 @@
+{
+  "trainCode": "G171",
+  "date": "2026-07-24",
+  "startStation": "北京南",
+  "endStation": "定远",
+  "departTime": "07:44",
+  "arriveTime": "12:50",
+  "trainType": "G",
+  "bureau": "北京局",
+  "coachType": "复兴号/和谐号动车组",
+  "coachDepot": "北京车辆段",
+  "status": "正点",
+  "statusType": "on_time",
+  "stops": [
+    {
+      "station": "北京南",
+      "arriveTime": "----",
+      "departTime": "07:44",
+      "stayMinutes": null,
+      "isStart": true,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "廊坊",
+      "arriveTime": "08:02",
+      "departTime": "08:05",
+      "stayMinutes": 3,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "天津南",
+      "arriveTime": "08:24",
+      "departTime": "08:28",
+      "stayMinutes": 4,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "沧州西",
+      "arriveTime": "08:48",
+      "departTime": "08:50",
+      "stayMinutes": 2,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "德州东",
+      "arriveTime": "09:11",
+      "departTime": "09:14",
+      "stayMinutes": 3,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "济南西",
+      "arriveTime": "09:36",
+      "departTime": "09:40",
+      "stayMinutes": 4,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "泰安",
+      "arriveTime": "10:03",
+      "departTime": "10:05",
+      "stayMinutes": 2,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "曲阜东",
+      "arriveTime": "10:29",
+      "departTime": "10:32",
+      "stayMinutes": 3,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "滕州东",
+      "arriveTime": "10:50",
+      "departTime": "10:54",
+      "stayMinutes": 4,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "枣庄",
+      "arriveTime": "11:13",
+      "departTime": "11:15",
+      "stayMinutes": 2,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "徐州东",
+      "arriveTime": "11:35",
+      "departTime": "11:38",
+      "stayMinutes": 3,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "宿州东",
+      "arriveTime": "11:59",
+      "departTime": "12:03",
+      "stayMinutes": 4,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "蚌埠南",
+      "arriveTime": "12:25",
+      "departTime": "12:27",
+      "stayMinutes": 2,
+      "isStart": false,
+      "isEnd": false,
+      "exitGate": null
+    },
+    {
+      "station": "定远",
+      "arriveTime": "12:50",
+      "departTime": "----",
+      "stayMinutes": null,
+      "isStart": false,
+      "isEnd": true,
+      "exitGate": "6号出站口"
+    }
+  ]
+}

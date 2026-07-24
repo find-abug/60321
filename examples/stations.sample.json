@@ -1,0 +1,29 @@
+{
+  "updatedAt": "2026-07-24T07:55:24.309Z",
+  "source": "https://kyfw.12306.cn/otn/resources/js/framework/station_name.js",
+  "total": 3375,
+  "rawEntries": 3375,
+  "hot": [
+    "北京",
+    "北京南",
+    "北京西",
+    "上海",
+    "上海虹桥",
+    "广州",
+    "广州南",
+    "深圳",
+    "深圳北",
+    "杭州",
+    "杭州东",
+    "天津",
+    "重庆北",
+    "长沙南",
+    "哈尔滨",
+    "武汉",
+    "成都东",
+    "西安北",
+    "南京南",
+    "郑州东"
+  ],
+  "note": "完整 A-Z 分组数据见 backend/src/data/stations.json（12306 官方 station_name.js）"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "station-board-api",
+  "version": "1.0.0",
+  "description": "车站小屏 - 候车大屏 API（缓存 + Provider 可替换）",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "build:stations": "node scripts/build-stations.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pinyin-pro": "^3.26.0"
+  }
+}

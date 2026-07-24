@@ -1,0 +1,32 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/HomePage",
+      "style": {
+        "navigationBarTitleText": "60321",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/train-info/TrainInfoPage",
+      "style": {
+        "navigationBarTitleText": "车站大屏",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/train-detail/TrainDetailPage",
+      "style": {
+        "navigationBarTitleText": "车次详情",
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarBackgroundColor": "#1B6EF3",
+    "navigationBarTextStyle": "white",
+    "navigationBarTitleText": "60321",
+    "backgroundColor": "#EEF2F6",
+    "backgroundTextStyle": "dark"
+  }
+}

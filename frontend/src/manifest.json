@@ -1,0 +1,28 @@
+{
+  "name": "60321",
+  "appid": "__UNI__STATIONBOARD",
+  "description": "铁路候车信息站 · 12306车站大屏风格查询",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "uniStatistics": {
+    "enable": false
+  },
+  "h5": {
+    "title": "60321 - 铁路候车大屏 | 正晚点·检票口",
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    },
+    "devServer": {
+      "port": 5173,
+      "proxy": {
+        "/api": {
+          "target": "http://localhost:3001",
+          "changeOrigin": true
+        }
+      }
+    }
+  },
+  "vueVersion": "3"
+}
