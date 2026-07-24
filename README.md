@@ -15,7 +15,7 @@ npm run dev
 ```
 
 - API：http://localhost:3001  
-- H5：http://localhost:5173（hash 路由，Vite 代理 `/api` → 后端）
+- H5：http://localhost:5173   （hash 路由，Vite 代理 `/api` → 后端）
 
 分别启动：
 
